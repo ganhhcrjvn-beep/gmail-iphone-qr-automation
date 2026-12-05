@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+config.json
+saved_device_names.json
+state.lock/
+outputs/
+*.jpg
+*.jpeg
+*.png
+*.ipa
+*.log
+*DANH-SACH-GMAIL*
+*TRANG-THAI-VA-LINK*
+device-settings/

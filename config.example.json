@@ -1,0 +1,19 @@
+{
+  "pionlogin_base_url": "http://localhost:22222",
+  "recovery_email": "YOUR_RECOVERY_EMAIL@gmail.com",
+  "passkey_extension_id": "YOUR_PASSKEY_EXTENSION_ID",
+  "master_txt_path": "./outputs/DANH-SACH-GMAIL-MASTER.txt",
+  "detail_json_path": "./outputs/DANH-SACH-GMAIL-CHITIET.json",
+  "username_source_json": "./outputs/username_source.json",
+  "saved_device_names_json": "./config.device_names.json",
+  "panda_helper_ipa_path": "C:/path/to/PandaHelper.ipa",
+  "wifi": {
+    "ssid": "YOUR_WIFI_SSID",
+    "password": "YOUR_WIFI_PASSWORD"
+  },
+  "router": {
+    "host": "192.168.1.1",
+    "username": "root",
+    "password": "YOUR_ROUTER_PASSWORD"
+  }
+}

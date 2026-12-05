@@ -1,0 +1,5 @@
+playwright>=1.45.0
+pillow>=10.0.0
+zxing-cpp>=2.2.0
+pymobiledevice3>=4.0.0
+paramiko>=3.4.0
